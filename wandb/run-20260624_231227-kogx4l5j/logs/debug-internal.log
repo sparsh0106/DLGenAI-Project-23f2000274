@@ -1,0 +1,18 @@
+{"time":"2026-06-24T23:12:27.396698761+05:30","level":"INFO","msg":"wandb-core"}
+{"time":"2026-06-24T23:12:27.396815706+05:30","level":"INFO","msg":"stream: starting","core version":"0.28.0"}
+{"time":"2026-06-24T23:12:57.500846425+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/graphql\": net/http: request canceled (Client.Timeout exceeded while awaiting headers)"}
+{"time":"2026-06-24T23:13:22.736338258+05:30","level":"INFO","msg":"stream: created new stream","id":"kogx4l5j"}
+{"time":"2026-06-24T23:13:22.736392265+05:30","level":"INFO","msg":"handler: started"}
+{"time":"2026-06-24T23:13:22.736522692+05:30","level":"INFO","msg":"stream: started"}
+{"time":"2026-06-24T23:13:22.736563737+05:30","level":"INFO","msg":"writer: started","stream_id":"kogx4l5j"}
+{"time":"2026-06-24T23:13:22.73657347+05:30","level":"INFO","msg":"sender: started"}
+{"time":"2026-06-24T23:13:26.080885319+05:30","level":"INFO","msg":"filestream: sending request","total_files":1}
+{"time":"2026-06-24T23:13:35.062800684+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-06-24T23:13:40.595276823+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-06-24T23:13:40.595392697+05:30","level":"INFO","msg":"filestream: sending request","total_files":2,"history_offset":0,"history_lines":2,"uploaded_len":5,"complete":true,"exit_code":0}
+{"time":"2026-06-24T23:13:53.330855056+05:30","level":"INFO","msg":"filestream: request sent","status":"200 OK"}
+{"time":"2026-06-24T23:13:53.333058926+05:30","level":"INFO","msg":"handler: operation stats","stats":{}}
+{"time":"2026-06-24T23:13:53.336963858+05:30","level":"INFO","msg":"stream: finishing up"}
+{"time":"2026-06-24T23:13:53.336976644+05:30","level":"INFO","msg":"handler: closed"}
+{"time":"2026-06-24T23:13:53.338837992+05:30","level":"INFO","msg":"sender: closed"}
+{"time":"2026-06-24T23:13:53.338847375+05:30","level":"INFO","msg":"stream: all finished"}

@@ -1,0 +1,1 @@
+{"columns":["config","map@3","missed"],"data":[["lemmatization + word TF-IDF",0.3386,909],["stemming + word TF-IDF",0.3683,748],["lowercase + stopwords + word",0.3847,670],["no preprocessing + word",0.3853,674],["no preprocessing + char 0.3",0.3618,874]]}
