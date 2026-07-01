@@ -1,0 +1,73 @@
+_wandb:
+    value:
+        cli_version: 0.28.0
+        e:
+            lv1xstd2z7e845orfrqraw3csu2s7g9y:
+                codePath: /run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/pre-trained_main.ipynb
+                codePathLocal: pre-trained_main.ipynb
+                email: 5p4r584g4rw4l0106@gmail.com
+                executable: /home/sparsh-sigma/miniconda3/envs/torch_env/bin/python
+                git:
+                    commit: f40543510548fba7bb83e487f468cc71958f8b68
+                    remote: https://github.com/sparsh0106/DLGenAI-Project-23f2000274.git
+                host: sparsh-sigma-Dell-G15-5520
+                os: Linux-7.0.0-27-generic-x86_64-with-glibc2.43
+                program: /run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/pre-trained_main.ipynb
+                python: CPython 3.10.20
+                root: /run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project
+                startedAt: "2026-07-01T16:46:31.721138Z"
+                writerId: lv1xstd2z7e845orfrqraw3csu2s7g9y
+        m: []
+        python_version: 3.10.20
+        t:
+            "1":
+                - 1
+                - 5
+                - 11
+                - 33
+                - 41
+                - 49
+                - 51
+                - 53
+                - 63
+                - 71
+                - 75
+                - 98
+                - 105
+            "2":
+                - 1
+                - 5
+                - 11
+                - 33
+                - 41
+                - 49
+                - 51
+                - 53
+                - 63
+                - 71
+                - 75
+                - 98
+                - 105
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.10.20
+            "5": 0.28.0
+            "6": 5.9.0
+            "8":
+                - 1
+            "12": 0.28.0
+            "13": linux-x86_64
+batch_size:
+    value: 16
+instruction_prefix:
+    value: true
+milestone:
+    value: 2
+model:
+    value: Qwen/Qwen3-VL-Embedding-2B
+normalize:
+    value: true
+torch_dtype:
+    value: float16
