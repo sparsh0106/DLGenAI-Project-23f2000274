@@ -1,0 +1,29 @@
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_setup.py:_flush():81] Current SDK version is 0.28.0
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_setup.py:_flush():81] Configure stats pid to 262295
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_init.py:setup_run_log_directory():725] Logging user logs to /run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/wandb/run-20260727_153938-napkm0a2/logs/debug.log
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_init.py:setup_run_log_directory():726] Logging internal logs to /run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/wandb/run-20260727_153938-napkm0a2/logs/debug-internal.log
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_init.py:monkeypatch_ipython():644] configuring jupyter hooks <wandb.sdk.wandb_init._WandbInit object at 0x7b3b1d153880>
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_init.py:init():768] calling init triggers
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_init.py:init():773] wandb.init called with sweep_config: {}
+config: {'final_model': 'RAG-pipeline', 'bi_encoder': 'all-mpnet-base-v2', 'cross_encoder': 'BAAI/bge-reranker-base', 'zero_shot': 'facebook/bart-large-mnli', 'retrieval_k': 20, 'top_docs': 5, 'kb_type': 'prompt+answer', 'preprocessing': 'filler_prefix_removal', '_wandb': {}}
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_init.py:init():816] starting backend
+2026-07-27 15:39:38,412 INFO    MainThread:262295 [wandb_init.py:init():831] sending inform_init request
+2026-07-27 15:39:39,042 INFO    MainThread:262295 [wandb_init.py:init():836] backend started and connected
+2026-07-27 15:39:39,044 INFO    MainThread:262295 [wandb_run.py:_label_probe_notebook():1276] probe notebook
+2026-07-27 15:39:39,045 INFO    MainThread:262295 [wandb_init.py:init():906] updated telemetry
+2026-07-27 15:39:39,049 INFO    MainThread:262295 [wandb_init.py:init():929] communicating run to backend with 90.0 second timeout
+2026-07-27 15:39:39,711 INFO    MainThread:262295 [wandb_init.py:init():974] starting run threads in backend
+2026-07-27 15:39:39,916 INFO    MainThread:262295 [wandb_run.py:_console_start():2523] atexit reg
+2026-07-27 15:39:39,916 INFO    MainThread:262295 [wandb_run.py:_redirect():2373] redirect: wrap_raw
+2026-07-27 15:39:39,916 INFO    MainThread:262295 [wandb_run.py:_redirect():2442] Wrapping output streams.
+2026-07-27 15:39:39,916 INFO    MainThread:262295 [wandb_run.py:_redirect():2465] Redirects installed.
+2026-07-27 15:39:39,918 INFO    MainThread:262295 [wandb_init.py:init():1012] run started, returning control to user process
+2026-07-27 15:39:39,919 INFO    MainThread:262295 [wandb_run.py:_finish():2285] finishing run sparsh0106-iit-madras/23f2000274-t22026/napkm0a2
+2026-07-27 15:39:41,020 INFO    MainThread:262295 [jupyter.py:save_history():435] not saving jupyter history
+2026-07-27 15:39:41,020 INFO    MainThread:262295 [jupyter.py:save_ipynb():362] not saving jupyter notebook
+2026-07-27 15:39:41,020 INFO    MainThread:262295 [wandb_init.py:_jupyter_teardown():629] cleaning up jupyter logic
+2026-07-27 15:39:41,020 INFO    MainThread:262295 [wandb_run.py:_atexit_cleanup():2490] got exitcode: 0
+2026-07-27 15:39:41,020 INFO    MainThread:262295 [wandb_run.py:_restore():2472] restore
+2026-07-27 15:39:41,020 INFO    MainThread:262295 [wandb_run.py:_restore():2478] restore done
+2026-07-27 15:39:44,272 INFO    MainThread:262295 [wandb_run.py:_footer_sync_info():3895] logging synced files

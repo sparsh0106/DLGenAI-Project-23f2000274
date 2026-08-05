@@ -1,0 +1,40 @@
+{
+  "os": "Linux-7.0.0-27-generic-x86_64-with-glibc2.43",
+  "python": "CPython 3.10.20",
+  "startedAt": "2026-07-24T04:13:43.888877Z",
+  "program": "/run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/fine_tuned.ipynb",
+  "codePath": "/run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/fine_tuned.ipynb",
+  "codePathLocal": "fine_tuned.ipynb",
+  "git": {
+    "remote": "https://github.com/sparsh0106/DLGenAI-Project-23f2000274.git",
+    "commit": "f004b5572800dac63fe287efbb3250abbd459bd5"
+  },
+  "email": "5p4r584g4rw4l0106@gmail.com",
+  "root": "/run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project",
+  "host": "sparsh-sigma-Dell-G15-5520",
+  "executable": "/home/sparsh-sigma/miniconda3/envs/torch_env/bin/python",
+  "cpu_count": 10,
+  "cpu_count_logical": 16,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "318828433408",
+      "used": "263063552000"
+    }
+  },
+  "memory": {
+    "total": "40381685760"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "memoryTotal": "6442450944",
+      "cudaCores": 3840,
+      "architecture": "Ampere",
+      "uuid": "GPU-50bcbf39-dd9f-3a39-20d0-fcdab1c07236"
+    }
+  ],
+  "cudaVersion": "13.2",
+  "writerId": "qojj7in11pkr52ujtt8d5v3hay98y4oq"
+}

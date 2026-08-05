@@ -1,0 +1,76 @@
+_wandb:
+    value:
+        cli_version: 0.28.0
+        e:
+            d7bows7r4vy8vmk25p6lud9afe7aogo3:
+                codePath: /run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/my_choice.ipynb
+                codePathLocal: my_choice.ipynb
+                email: 5p4r584g4rw4l0106@gmail.com
+                executable: /home/sparsh-sigma/miniconda3/envs/torch_env/bin/python
+                git:
+                    commit: 548a2e2df0cadf9540d65a8c2e9541ae85243939
+                    remote: https://github.com/sparsh0106/DLGenAI-Project-23f2000274.git
+                host: sparsh-sigma-Dell-G15-5520
+                os: Linux-7.0.0-28-generic-x86_64-with-glibc2.43
+                program: /run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/my_choice.ipynb
+                python: CPython 3.10.20
+                root: /run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project
+                startedAt: "2026-07-27T10:17:23.088928Z"
+                writerId: d7bows7r4vy8vmk25p6lud9afe7aogo3
+        m: []
+        python_version: 3.10.20
+        t:
+            "1":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 51
+                - 53
+                - 63
+                - 71
+                - 75
+                - 98
+                - 105
+            "2":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 51
+                - 53
+                - 63
+                - 71
+                - 75
+                - 98
+                - 105
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.10.20
+            "5": 0.28.0
+            "6": 5.13.1
+            "8":
+                - 1
+                - 2
+            "12": 0.28.0
+            "13": linux-x86_64
+bi_encoder:
+    value: all-mpnet-base-v2
+cross_encoder:
+    value: BAAI/bge-reranker-base
+final_model:
+    value: RAG-pipeline
+kb_type:
+    value: prompt+answer
+preprocessing:
+    value: filler_prefix_removal
+retrieval_k:
+    value: 20
+top_docs:
+    value: 5
+zero_shot:
+    value: facebook/bart-large-mnli

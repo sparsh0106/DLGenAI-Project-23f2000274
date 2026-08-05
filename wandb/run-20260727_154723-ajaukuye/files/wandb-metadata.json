@@ -1,0 +1,17 @@
+{
+  "os": "Linux-7.0.0-28-generic-x86_64-with-glibc2.43",
+  "python": "CPython 3.10.20",
+  "startedAt": "2026-07-27T10:17:23.088928Z",
+  "program": "/run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/my_choice.ipynb",
+  "codePath": "/run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project/my_choice.ipynb",
+  "codePathLocal": "my_choice.ipynb",
+  "git": {
+    "remote": "https://github.com/sparsh0106/DLGenAI-Project-23f2000274.git",
+    "commit": "548a2e2df0cadf9540d65a8c2e9541ae85243939"
+  },
+  "email": "5p4r584g4rw4l0106@gmail.com",
+  "root": "/run/media/sparsh-sigma/CaptainSlow/Programming Stuff/Programming Stuff/Deep Learning and Gen AI/Project",
+  "host": "sparsh-sigma-Dell-G15-5520",
+  "executable": "/home/sparsh-sigma/miniconda3/envs/torch_env/bin/python",
+  "writerId": "d7bows7r4vy8vmk25p6lud9afe7aogo3"
+}

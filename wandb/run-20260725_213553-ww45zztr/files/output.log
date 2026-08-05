@@ -1,0 +1,2 @@
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+[transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.

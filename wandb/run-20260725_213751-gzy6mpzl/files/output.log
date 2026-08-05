@@ -1,0 +1,5 @@
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+torch.float16
+torch.float16
+True
+False
