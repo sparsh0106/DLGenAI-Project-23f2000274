@@ -1,0 +1,9 @@
+streamlit
+numpy
+pandas
+faiss-cpu
+sentence-transformers
+transformers
+torch
+accelerate
+scikit-learn
