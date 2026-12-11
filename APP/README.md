@@ -1,29 +1,31 @@
-SMART MCQ Solver
+# SMART MCQ Solver — Streamlit RAG Application
 
-Streamlit deployment for the SMART MCQ Solver RAG pipeline.
+Interactive **Streamlit** web application deploying the Milestone 3 Retrieval-Augmented Generation (RAG) multiple-choice solver from the `My_Choice` branch.
 
-Pipeline
+## Inference Pipeline
 
-Question
-→ all-mpnet-base-v2
-→ FAISS top-20 retrieval
-→ BAAI/bge-reranker-base
-→ top-5 context
-→ facebook/bart-large-mnli
-→ Top-3 answer ranking
+```text
+Question + Options (A–E)
+  → SentenceTransformer (all-mpnet-base-v2)
+  → FAISS Top-20 Semantic Retrieval
+  → Cross-Encoder Reranking (BAAI/bge-reranker-base → Top-5 Context)
+  → Zero-Shot Scoring (facebook/bart-large-mnli)
+  → Top-3 Ranked Answer Predictions
+```
 
-Local setup
+## Local Setup
 
-Put your course dataset at data/train.csv, then:
+1. Ensure `data/train.csv` is present inside `APP/data/`.
+2. Install dependencies, build the FAISS index, and launch Streamlit:
 
+```bash
 pip install -r requirements.txt
 python prepare_artifacts.py
 streamlit run app.py
+```
 
-prepare_artifacts.py creates:
+## Files
 
-artifacts/faiss.index
-
-artifacts/kb.pkl
-
-Commit those artifact files to the deployment repository.
+- `app.py` — Streamlit UI and live RAG inference pipeline.
+- `prepare_artifacts.py` — Offline script that encodes the knowledge base and generates `artifacts/faiss.index` and `artifacts/kb.pkl`.
+- `requirements.txt` — Python dependencies (`streamlit`, `faiss-cpu`, `sentence-transformers`, `transformers`, `torch`, etc.).
